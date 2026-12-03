@@ -1,7 +1,7 @@
 import os
 
 ENTRY = "My GPS said 'arriving in 2 minutes' for forty minutes, so technically I was on time in a parallel universe."
-MAX_CHARS = 140  # the gate accepts 1..140 characters
+MAX_CHARS = 140  # gate: entry must be 1..140 characters
 
 
 def entry_text():
